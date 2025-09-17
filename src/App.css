@@ -1,0 +1,58 @@
+.container {
+    height: 100vh;
+    background-color: aquamarine;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.container > div {
+    background-color: aliceblue;
+    box-shadow: 0 2px 4px 4px rgba(0, 0, 0, 0.2);
+    padding: 40px;
+    place-items: center;
+}
+
+.heading {
+    font-size: 40px;
+    color:darkgreen;
+}
+
+.btns > button {
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+    font-size: 16px;
+    margin: 10px;
+    color: white;
+    transition: 500ms ease-in-out;
+}
+.increaseBtn {
+    background-color: dodgerblue;
+    padding: 12px 24px;
+    cursor: pointer;
+}
+.increaseBtn:hover {
+    transform:translate(0, -3px);
+    background-color: deepskyblue;
+}
+
+.decreaseBtn {
+    background-color: crimson;
+    padding: 12px 24px;
+    cursor: pointer;
+}
+.decreaseBtn:hover {
+    transform:translate(0, -3px);
+    background-color: red;
+}
+
+.resetBtn {
+    background-color: limegreen;
+    padding: 12px 24px;
+    cursor: pointer;
+}
+.resetBtn:hover {
+    transform:translate(0, -3px);
+    background-color:lime;
+}
